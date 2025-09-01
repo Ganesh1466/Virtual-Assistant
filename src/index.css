@@ -1,0 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:"Nunito Sans",sans-serif;
+}
+body{
+  background-color: black;
+}
+.main{
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display:flex;
+  justify-content: start;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+#nova{
+  height: 55%;
+}
+span{
+  color:white;
+  font-size: 2.5rem;
+  margin-top: 30px;
+  font-weight: bold;
+  text-align: center;
+
+}
+#btn{
+  margin: 30px;
+ font-size: 1rem;
+  width: 20vh;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  font-weight: bold;
+background-color: rgb(14, 200, 246);
+ box-shadow: 2px 2px 50px rgb(14, 200, 246) ;
+  border-radius: 30px;
+  cursor: pointer;
+  
+}
+.response{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+#img-speaking{
+width: 100px;
+}
+#ai{
+  height:100px;
+  width: 50vh;
+}
+p{
+  font-size: 1.3vmax;
+  color: white;
+  padding: 0px 40px;
+  text-align: center;
+}
+span{
+  background: linear-gradient(to right ,rgb(6, 159, 219),rgb(217, 14, 231));
+background-clip: text;
+color: transparent;
+
+}
+#btn:hover{
+background-color: rgb(14, 200, 246);
+}
